@@ -28,5 +28,5 @@ Supabase. Dipakai sungguhan oleh klien, bukan demo.
 
 ## Kontak
 
-- Email: hakimofa0910@gmail.com
+- Email: muhammadaufa1004@gmail.com
 - Lokasi: Semarang, Jawa Tengah
